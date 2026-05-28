@@ -1,0 +1,8 @@
+lambda = 0.6
+Total: 4241, Correct: 2947, Accuracy: 69.49%, IMG-Accuracy: 75.86%
+lambda = 0.5
+Total: 4241, Correct: 2929, Accuracy: 69.06%, IMG-Accuracy: 74.96%
+lambda = 0.4
+Total: 4241, Correct: 2889, Accuracy: 68.12%, IMG-Accuracy: 72.98%
+lambda = 0.3
+Total: 4241, Correct: 2885, Accuracy: 68.03%, IMG-Accuracy: 72.78%

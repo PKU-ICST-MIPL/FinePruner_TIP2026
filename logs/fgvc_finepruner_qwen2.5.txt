@@ -1,0 +1,246 @@
+ **************************** bird **************************** 
+lambda = 0.6
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='bird-200', image_folder='/data/wangzishuo/datasets/bird_200', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-bird', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.6, 0.36, 0.216]', image_token_ratio=1.0, prompt_query='Which of these birds is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+bird-200 /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.6095961339316535}
+Time taken: 2014.5419068336487 seconds
+#################################
+lambda = 0.5
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='bird-200', image_folder='/data/wangzishuo/datasets/bird_200', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-bird', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.5, 0.25, 0.125]', image_token_ratio=1.0, prompt_query='Which of these birds is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+bird-200 /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.5750776665516051}
+Time taken: 1895.157931804657 seconds
+#################################
+lambda = 0.4
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='bird-200', image_folder='/data/wangzishuo/datasets/bird_200', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-bird', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.4, 0.16, 0.064]', image_token_ratio=1.0, prompt_query='Which of these birds is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+bird-200 /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.5324473593372454}
+Time taken: 1828.9870042800903 seconds
+#################################
+lambda = 0.3
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='bird-200', image_folder='/data/wangzishuo/datasets/bird_200', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-bird', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.3, 0.09, 0.027]', image_token_ratio=1.0, prompt_query='Which of these birds is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+bird-200 /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.49982740766309974}
+Time taken: 1875.1194515228271 seconds
+#################################
+lambda = 0.2
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='bird-200', image_folder='/data/wangzishuo/datasets/bird_200', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-bird', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.2, 0.04, 0.008]', image_token_ratio=1.0, prompt_query='Which of these birds is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+bird-200 /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.4590956161546427}
+Time taken: 1789.624638557434 seconds
+#################################
+ **************************** aircraft **************************** 
+lambda = 0.6
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='fgvc_aircraft', image_folder='/data/wangzishuo/datasets/fgvc-aircraft-2013b', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-aircraft', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.6, 0.36, 0.216]', image_token_ratio=1.0, prompt_query='Which of these aircrafts is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+fgvc_aircraft /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.5508550855085509}
+Time taken: 1230.4984407424927 seconds
+#################################
+lambda = 0.5
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='fgvc_aircraft', image_folder='/data/wangzishuo/datasets/fgvc-aircraft-2013b', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-aircraft', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.5, 0.25, 0.125]', image_token_ratio=1.0, prompt_query='Which of these aircrafts is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+fgvc_aircraft /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.5094509450945095}
+Time taken: 1196.7348892688751 seconds
+#################################
+lambda = 0.4
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='fgvc_aircraft', image_folder='/data/wangzishuo/datasets/fgvc-aircraft-2013b', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-aircraft', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.4, 0.16, 0.064]', image_token_ratio=1.0, prompt_query='Which of these aircrafts is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+fgvc_aircraft /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.47014701470147013}
+Time taken: 1190.7784388065338 seconds
+#################################
+lambda = 0.3
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='fgvc_aircraft', image_folder='/data/wangzishuo/datasets/fgvc-aircraft-2013b', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-aircraft', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.3, 0.09, 0.027]', image_token_ratio=1.0, prompt_query='Which of these aircrafts is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+fgvc_aircraft /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.429042904290429}
+Time taken: 1205.2825758457184 seconds
+#################################
+lambda = 0.2
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='fgvc_aircraft', image_folder='/data/wangzishuo/datasets/fgvc-aircraft-2013b', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-aircraft', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.2, 0.04, 0.008]', image_token_ratio=1.0, prompt_query='Which of these aircrafts is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+fgvc_aircraft /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.41494149414941495}
+Time taken: 1166.6100018024445 seconds
+#################################
+ **************************** flower **************************** 
+lambda = 0.6
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='flowers102', image_folder='/data/wangzishuo/datasets/flowers102', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-flower', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.6, 0.36, 0.216]', image_token_ratio=1.0, prompt_query='Which of these flowers is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+flowers102 /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.7573589201496178}
+Time taken: 2111.375079393387 seconds
+#################################
+lambda = 0.5
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='flowers102', image_folder='/data/wangzishuo/datasets/flowers102', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-flower', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.5, 0.25, 0.125]', image_token_ratio=1.0, prompt_query='Which of these flowers is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+flowers102 /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.725809074646284}
+Time taken: 1971.3190324306488 seconds
+#################################
+lambda = 0.4
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='flowers102', image_folder='/data/wangzishuo/datasets/flowers102', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-flower', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.4, 0.16, 0.064]', image_token_ratio=1.0, prompt_query='Which of these flowers is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+flowers102 /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.7154008781915758}
+Time taken: 1972.5243072509766 seconds
+#################################
+lambda = 0.3
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='flowers102', image_folder='/data/wangzishuo/datasets/flowers102', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-flower', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.3, 0.09, 0.027]', image_token_ratio=1.0, prompt_query='Which of these flowers is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+flowers102 /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.7256464465766791}
+Time taken: 2074.401371717453 seconds
+#################################
+lambda = 0.2
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='flowers102', image_folder='/data/wangzishuo/datasets/flowers102', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-flower', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.2, 0.04, 0.008]', image_token_ratio=1.0, prompt_query='Which of these flowers is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+flowers102 /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.7106846641730362}
+Time taken: 2063.026391506195 seconds
+#################################
+ **************************** pet **************************** 
+lambda = 0.6
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='oxford_pet', image_folder='/data/wangzishuo/datasets/oxford_pet', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-pet', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.6, 0.36, 0.216]', image_token_ratio=1.0, prompt_query='Which of these pets is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+oxford_pet /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.8214772417552466}
+Time taken: 1288.000316143036 seconds
+#################################
+lambda = 0.5
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='oxford_pet', image_folder='/data/wangzishuo/datasets/oxford_pet', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-pet', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.5, 0.25, 0.125]', image_token_ratio=1.0, prompt_query='Which of these pets is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+oxford_pet /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.7743254292722813}
+Time taken: 1201.9012937545776 seconds
+#################################
+lambda = 0.4
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='oxford_pet', image_folder='/data/wangzishuo/datasets/oxford_pet', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-pet', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.4, 0.16, 0.064]', image_token_ratio=1.0, prompt_query='Which of these pets is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+oxford_pet /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.7301717089125103}
+Time taken: 1161.181711435318 seconds
+#################################
+lambda = 0.3
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='oxford_pet', image_folder='/data/wangzishuo/datasets/oxford_pet', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-pet', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.3, 0.09, 0.027]', image_token_ratio=1.0, prompt_query='Which of these pets is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+oxford_pet /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.6587626056146089}
+Time taken: 1141.9303872585297 seconds
+#################################
+lambda = 0.2
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='oxford_pet', image_folder='/data/wangzishuo/datasets/oxford_pet', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-pet', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.2, 0.04, 0.008]', image_token_ratio=1.0, prompt_query='Which of these pets is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+oxford_pet /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.5827200872172253}
+Time taken: 1118.521166086197 seconds
+#################################
+ **************************** car **************************** 
+lambda = 0.6
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='stanford_cars', image_folder='/data/wangzishuo/datasets/stanford_cars', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-car', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.6, 0.36, 0.216]', image_token_ratio=1.0, prompt_query='Which of these cars is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+stanford_cars /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.7367242880238777}
+Time taken: 2781.771270275116 seconds
+#################################
+lambda = 0.5
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='stanford_cars', image_folder='/data/wangzishuo/datasets/stanford_cars', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-car', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.5, 0.25, 0.125]', image_token_ratio=1.0, prompt_query='Which of these cars is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+stanford_cars /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.6904613853998259}
+Time taken: 3022.603127479553 seconds
+#################################
+lambda = 0.4
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='stanford_cars', image_folder='/data/wangzishuo/datasets/stanford_cars', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-car', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.4, 0.16, 0.064]', image_token_ratio=1.0, prompt_query='Which of these cars is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+stanford_cars /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.6614848899390623}
+Time taken: 3082.1592614650726 seconds
+#################################
+lambda = 0.3
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='stanford_cars', image_folder='/data/wangzishuo/datasets/stanford_cars', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-car', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.3, 0.09, 0.027]', image_token_ratio=1.0, prompt_query='Which of these cars is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+stanford_cars /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.6376072627782614}
+Time taken: 2937.1750423908234 seconds
+#################################
+lambda = 0.2
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='stanford_cars', image_folder='/data/wangzishuo/datasets/stanford_cars', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-car', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.2, 0.04, 0.008]', image_token_ratio=1.0, prompt_query='Which of these cars is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+stanford_cars /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.6127347344857604}
+Time taken: 2736.6852951049805 seconds
+#################################
+ **************************** food **************************** 
+lambda = 0.6
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='food101', image_folder='/data/wangzishuo/datasets/food-101', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-food', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.6, 0.36, 0.216]', image_token_ratio=1.0, prompt_query='Which of these dishes is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+food101 /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.8414257425742574}
+Time taken: 8406.017508268356 seconds
+#################################
+lambda = 0.5
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='food101', image_folder='/data/wangzishuo/datasets/food-101', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-food', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.5, 0.25, 0.125]', image_token_ratio=1.0, prompt_query='Which of these dishes is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+food101 /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.82209900990099}
+Time taken: 7954.724221944809 seconds
+#################################
+lambda = 0.4
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='food101', image_folder='/data/wangzishuo/datasets/food-101', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-food', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.4, 0.16, 0.064]', image_token_ratio=1.0, prompt_query='Which of these dishes is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+food101 /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.8012673267326733}
+Time taken: 7902.049504518509 seconds
+#################################
+lambda = 0.3
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='food101', image_folder='/data/wangzishuo/datasets/food-101', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-food', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.3, 0.09, 0.027]', image_token_ratio=1.0, prompt_query='Which of these dishes is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+food101 /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.7571089108910891}
+Time taken: 8177.048498868942 seconds
+#################################
+lambda = 0.2
+Options already exist. Loading
+=========================Start Evaluating ...=========================
+Namespace(model_path='/data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct', dataset='food101', image_folder='/data/wangzishuo/datasets/food-101', results_output_folder='./playground/data/eval/foci/answers/qwen2.5-vl-7b-wzs-food', data_output_folder='./data', temperature=0.0, top_p=None, num_beams=1, max_new_tokens=128, layer_list='[7,14,21]', image_token_ratio_list='[0.2, 0.04, 0.008]', image_token_ratio=1.0, prompt_query='Which of these dishes is shown in the image?', max_examples=9999, task='mc', choice_enumeration='ABCD', model_revision='main')
+food101 /data/wangzishuo/mllm/Qwen2.5-VL-7B-Instruct
+{'generation_failures': 0.0, 'accuracy': 0.7108910891089109}
+Time taken: 8257.697106838226 seconds
+#################################

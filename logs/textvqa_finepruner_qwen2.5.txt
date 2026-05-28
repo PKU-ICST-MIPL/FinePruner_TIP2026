@@ -1,0 +1,19 @@
+lambda = 0.6
+Qwen2.5-VL-7B-Instruct
+Samples: 5000
+Accuracy: 76.79%
+
+lambda = 0.5
+Qwen2.5-VL-7B-Instruct
+Samples: 5000
+Accuracy: 76.02%
+
+lambda = 0.4
+Qwen2.5-VL-7B-Instruct
+Samples: 5000
+Accuracy: 73.75%
+
+lambda = 0.3
+Qwen2.5-VL-7B-Instruct
+Samples: 5000
+Accuracy: 57.72%

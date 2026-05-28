@@ -1,0 +1,276 @@
+lambda = 0.6
+Please make sure to use our provided visual features as gqadataset.org for better comparability. We provide both spatial and object-based features trained on GQA train set.
+In particular please avoid using features from https://github.com/peteanderson80/bottom-up-attention since they were trained on images contained in the GQA validation set and thus may give false scores improvement.
+
+Please consider using --consistency to compute consistency scores for entailed questions.
+If you do so, please provide answers to all questions in val_all_questions.json.
+
+Please consider using --grounding to compute attention scores.
+If you do so, please provide attention maps through --attentions.
+
+Loading questions...
+Loading predictions...
+
+Binary: 78.47%
+Open: 43.22%
+Accuracy: 59.40%
+Validity: 0.00%
+Plausibility: 0.00%
+Distribution: 1.66 (lower is better)
+
+Accuracy / structural type:
+  choose: 81.84% (1129 questions)
+  compare: 68.59% (589 questions)
+  logical: 77.43% (1803 questions)
+  query: 43.22% (6805 questions)
+  verify: 80.20% (2252 questions)
+
+Accuracy / semantic type:
+  attr: 68.68% (5186 questions)
+  cat: 47.78% (1149 questions)
+  global: 50.32% (157 questions)
+  obj: 81.49% (778 questions)
+  rel: 49.87% (5308 questions)
+
+Accuracy / steps number:
+  1: 72.57% (237 questions)
+  2: 53.17% (6395 questions)
+  3: 61.84% (4266 questions)
+  4: 72.64% (793 questions)
+  5: 77.25% (822 questions)
+  6: 80.49% (41 questions)
+  7: 70.00% (20 questions)
+  8: 66.67% (3 questions)
+  9: 100.00% (1 questions)
+
+Accuracy / words number:
+  3: 36.42% (151 questions)
+  4: 50.79% (630 questions)
+  5: 46.43% (1290 questions)
+  6: 55.93% (2074 questions)
+  7: 60.78% (1642 questions)
+  8: 58.57% (1185 questions)
+  9: 63.86% (1281 questions)
+  10: 67.17% (1249 questions)
+  11: 61.27% (994 questions)
+  12: 67.08% (638 questions)
+  13: 61.04% (462 questions)
+  14: 66.96% (345 questions)
+  15: 70.46% (237 questions)
+  16: 64.10% (117 questions)
+  17: 64.89% (94 questions)
+  18: 72.37% (76 questions)
+  19: 76.74% (43 questions)
+  20: 62.50% (32 questions)
+  21: 78.95% (19 questions)
+  22: 66.67% (12 questions)
+  23: 25.00% (4 questions)
+  24: 100.00% (2 questions)
+  25: 100.00% (1 questions)
+lambda = 0.5
+Please make sure to use our provided visual features as gqadataset.org for better comparability. We provide both spatial and object-based features trained on GQA train set.
+In particular please avoid using features from https://github.com/peteanderson80/bottom-up-attention since they were trained on images contained in the GQA validation set and thus may give false scores improvement.
+
+Please consider using --consistency to compute consistency scores for entailed questions.
+If you do so, please provide answers to all questions in val_all_questions.json.
+
+Please consider using --grounding to compute attention scores.
+If you do so, please provide attention maps through --attentions.
+
+Loading questions...
+Loading predictions...
+
+Binary: 76.93%
+Open: 41.62%
+Accuracy: 57.82%
+Validity: 0.00%
+Plausibility: 0.00%
+Distribution: 1.71 (lower is better)
+
+Accuracy / structural type:
+  choose: 80.87% (1129 questions)
+  compare: 66.04% (589 questions)
+  logical: 75.71% (1803 questions)
+  query: 41.62% (6805 questions)
+  verify: 78.77% (2252 questions)
+
+Accuracy / semantic type:
+  attr: 67.66% (5186 questions)
+  cat: 45.26% (1149 questions)
+  global: 49.68% (157 questions)
+  obj: 79.05% (778 questions)
+  rel: 48.06% (5308 questions)
+
+Accuracy / steps number:
+  1: 73.42% (237 questions)
+  2: 51.57% (6395 questions)
+  3: 60.13% (4266 questions)
+  4: 71.00% (793 questions)
+  5: 76.16% (822 questions)
+  6: 73.17% (41 questions)
+  7: 70.00% (20 questions)
+  8: 66.67% (3 questions)
+  9: 100.00% (1 questions)
+
+Accuracy / words number:
+  3: 33.77% (151 questions)
+  4: 50.48% (630 questions)
+  5: 45.66% (1290 questions)
+  6: 54.39% (2074 questions)
+  7: 58.53% (1642 questions)
+  8: 57.38% (1185 questions)
+  9: 62.22% (1281 questions)
+  10: 65.33% (1249 questions)
+  11: 58.75% (994 questions)
+  12: 65.83% (638 questions)
+  13: 61.26% (462 questions)
+  14: 64.93% (345 questions)
+  15: 68.78% (237 questions)
+  16: 64.10% (117 questions)
+  17: 59.57% (94 questions)
+  18: 73.68% (76 questions)
+  19: 69.77% (43 questions)
+  20: 56.25% (32 questions)
+  21: 68.42% (19 questions)
+  22: 58.33% (12 questions)
+  23: 25.00% (4 questions)
+  24: 100.00% (2 questions)
+  25: 100.00% (1 questions)
+lambda = 0.4
+Please make sure to use our provided visual features as gqadataset.org for better comparability. We provide both spatial and object-based features trained on GQA train set.
+In particular please avoid using features from https://github.com/peteanderson80/bottom-up-attention since they were trained on images contained in the GQA validation set and thus may give false scores improvement.
+
+Please consider using --consistency to compute consistency scores for entailed questions.
+If you do so, please provide answers to all questions in val_all_questions.json.
+
+Please consider using --grounding to compute attention scores.
+If you do so, please provide attention maps through --attentions.
+
+Loading questions...
+Loading predictions...
+
+Binary: 74.28%
+Open: 36.81%
+Accuracy: 54.01%
+Validity: 0.00%
+Plausibility: 0.00%
+Distribution: 1.93 (lower is better)
+
+Accuracy / structural type:
+  choose: 78.21% (1129 questions)
+  compare: 64.01% (589 questions)
+  logical: 73.21% (1803 questions)
+  query: 36.81% (6805 questions)
+  verify: 75.84% (2252 questions)
+
+Accuracy / semantic type:
+  attr: 65.25% (5186 questions)
+  cat: 38.47% (1149 questions)
+  global: 46.50% (157 questions)
+  obj: 74.94% (778 questions)
+  rel: 43.54% (5308 questions)
+
+Accuracy / steps number:
+  1: 67.09% (237 questions)
+  2: 47.15% (6395 questions)
+  3: 56.56% (4266 questions)
+  4: 68.85% (793 questions)
+  5: 74.82% (822 questions)
+  6: 68.29% (41 questions)
+  7: 70.00% (20 questions)
+  8: 66.67% (3 questions)
+  9: 100.00% (1 questions)
+
+Accuracy / words number:
+  3: 33.77% (151 questions)
+  4: 45.24% (630 questions)
+  5: 41.63% (1290 questions)
+  6: 49.90% (2074 questions)
+  7: 55.79% (1642 questions)
+  8: 53.25% (1185 questions)
+  9: 58.39% (1281 questions)
+  10: 60.77% (1249 questions)
+  11: 55.94% (994 questions)
+  12: 62.23% (638 questions)
+  13: 58.01% (462 questions)
+  14: 62.03% (345 questions)
+  15: 63.29% (237 questions)
+  16: 61.54% (117 questions)
+  17: 56.38% (94 questions)
+  18: 67.11% (76 questions)
+  19: 67.44% (43 questions)
+  20: 53.12% (32 questions)
+  21: 68.42% (19 questions)
+  22: 58.33% (12 questions)
+  23: 25.00% (4 questions)
+  24: 100.00% (2 questions)
+  25: 100.00% (1 questions)
+lambda = 0.3
+Please make sure to use our provided visual features as gqadataset.org for better comparability. We provide both spatial and object-based features trained on GQA train set.
+In particular please avoid using features from https://github.com/peteanderson80/bottom-up-attention since they were trained on images contained in the GQA validation set and thus may give false scores improvement.
+
+Please consider using --consistency to compute consistency scores for entailed questions.
+If you do so, please provide answers to all questions in val_all_questions.json.
+
+Please consider using --grounding to compute attention scores.
+If you do so, please provide attention maps through --attentions.
+
+Loading questions...
+Loading predictions...
+
+Binary: 71.04%
+Open: 27.61%
+Accuracy: 47.54%
+Validity: 0.00%
+Plausibility: 0.00%
+Distribution: 3.37 (lower is better)
+
+Accuracy / structural type:
+  choose: 74.67% (1129 questions)
+  compare: 62.48% (589 questions)
+  logical: 69.61% (1803 questions)
+  query: 27.61% (6805 questions)
+  verify: 72.60% (2252 questions)
+
+Accuracy / semantic type:
+  attr: 60.95% (5186 questions)
+  cat: 26.02% (1149 questions)
+  global: 48.41% (157 questions)
+  obj: 72.49% (778 questions)
+  rel: 35.42% (5308 questions)
+
+Accuracy / steps number:
+  1: 54.85% (237 questions)
+  2: 39.53% (6395 questions)
+  3: 51.10% (4266 questions)
+  4: 64.82% (793 questions)
+  5: 70.68% (822 questions)
+  6: 80.49% (41 questions)
+  7: 55.00% (20 questions)
+  8: 66.67% (3 questions)
+  9: 100.00% (1 questions)
+
+Accuracy / words number:
+  3: 27.15% (151 questions)
+  4: 39.68% (630 questions)
+  5: 35.50% (1290 questions)
+  6: 42.82% (2074 questions)
+  7: 48.60% (1642 questions)
+  8: 47.09% (1185 questions)
+  9: 51.68% (1281 questions)
+  10: 55.32% (1249 questions)
+  11: 50.20% (994 questions)
+  12: 55.80% (638 questions)
+  13: 51.30% (462 questions)
+  14: 54.78% (345 questions)
+  15: 56.12% (237 questions)
+  16: 55.56% (117 questions)
+  17: 55.32% (94 questions)
+  18: 57.89% (76 questions)
+  19: 53.49% (43 questions)
+  20: 46.88% (32 questions)
+  21: 57.89% (19 questions)
+  22: 58.33% (12 questions)
+  23: 25.00% (4 questions)
+  24: 50.00% (2 questions)
+  25: 100.00% (1 questions)

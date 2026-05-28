@@ -1,0 +1,156 @@
+===============lambda=0.85, c-c-p, target_layer=[-1,0,1]===============
+**************** Latency: 118.76338594785335 ms ****************
+=========== Perception ===========
+total score: 1510.437675070028 
+
+	 existence  score: 190.0
+	 count  score: 155.0
+	 position  score: 128.33333333333334
+	 color  score: 165.0
+	 posters  score: 147.61904761904762
+	 celebrity  score: 133.23529411764707
+	 scene  score: 160.75
+	 landmark  score: 164.5
+	 artwork  score: 121.0
+	 OCR  score: 145.0
+
+
+=========== Cognition ===========
+total score: 351.42857142857144 
+
+	 commonsense_reasoning  score: 116.42857142857144
+	 numerical_calculation  score: 65.0
+	 text_translation  score: 112.5
+	 code_reasoning  score: 57.5
+
+
+===============lambda=0.77, c-c-p, target_layer=[-1,0,1]===============
+**************** Latency: 119.80302562810034 ms ****************
+=========== Perception ===========
+total score: 1510.389755902361 
+
+	 existence  score: 190.0
+	 count  score: 155.0
+	 position  score: 128.33333333333334
+	 color  score: 165.0
+	 posters  score: 146.9387755102041
+	 celebrity  score: 134.11764705882354
+	 scene  score: 159.25
+	 landmark  score: 164.0
+	 artwork  score: 120.25
+	 OCR  score: 147.5
+
+
+=========== Cognition ===========
+total score: 346.42857142857144 
+
+	 commonsense_reasoning  score: 116.42857142857144
+	 numerical_calculation  score: 65.0
+	 text_translation  score: 105.0
+	 code_reasoning  score: 60.0
+
+
+===============lambda=0.66, c-c-p, target_layer=[-1,0,1]===============
+**************** Latency: 124.10704489003336 ms ****************
+=========== Perception ===========
+total score: 1508.499799919968 
+
+	 existence  score: 190.0
+	 count  score: 155.0
+	 position  score: 128.33333333333334
+	 color  score: 165.0
+	 posters  score: 145.57823129251702
+	 celebrity  score: 135.58823529411762
+	 scene  score: 159.5
+	 landmark  score: 164.75
+	 artwork  score: 119.75
+	 OCR  score: 145.0
+
+
+=========== Cognition ===========
+total score: 331.07142857142856 
+
+	 commonsense_reasoning  score: 118.57142857142857
+	 numerical_calculation  score: 65.0
+	 text_translation  score: 97.5
+	 code_reasoning  score: 50.0
+
+
+===============lambda=0.54, c-c-p, target_layer=[-1,0,1]===============
+**************** Latency: 113.55175275007214 ms ****************
+=========== Perception ===========
+total score: 1505.6150460184074 
+
+	 existence  score: 190.0
+	 count  score: 155.0
+	 position  score: 128.33333333333334
+	 color  score: 165.0
+	 posters  score: 142.51700680272108
+	 celebrity  score: 136.76470588235296
+	 scene  score: 160.75
+	 landmark  score: 164.75
+	 artwork  score: 120.0
+	 OCR  score: 142.5
+
+
+=========== Cognition ===========
+total score: 341.07142857142856 
+
+	 commonsense_reasoning  score: 118.57142857142857
+	 numerical_calculation  score: 57.5
+	 text_translation  score: 105.0
+	 code_reasoning  score: 60.0
+
+
+===============lambda=0.39, c-c-p, target_layer=[-1,0,1]===============
+**************** Latency: 102.39829922686532 ms ****************
+=========== Perception ===========
+total score: 1495.657262905162 
+
+	 existence  score: 190.0
+	 count  score: 155.0
+	 position  score: 123.33333333333333
+	 color  score: 165.0
+	 posters  score: 142.1768707482993
+	 celebrity  score: 132.64705882352942
+	 scene  score: 160.25
+	 landmark  score: 163.0
+	 artwork  score: 119.25
+	 OCR  score: 145.0
+
+
+=========== Cognition ===========
+total score: 337.85714285714283 
+
+	 commonsense_reasoning  score: 122.85714285714285
+	 numerical_calculation  score: 50.0
+	 text_translation  score: 120.0
+	 code_reasoning  score: 45.0
+
+
+===============lambda=0.17, c-c-p, target_layer=[-1,0,1]===============
+**************** Latency: 100.8723241095796 ms ****************
+=========== Perception ===========
+total score: 1432.2754101640658 
+
+	 existence  score: 175.0
+	 count  score: 133.33333333333334
+	 position  score: 120.0
+	 color  score: 160.0
+	 posters  score: 144.89795918367346
+	 celebrity  score: 130.29411764705884
+	 scene  score: 159.5
+	 landmark  score: 157.25
+	 artwork  score: 117.0
+	 OCR  score: 135.0
+
+
+=========== Cognition ===========
+total score: 346.07142857142856 
+
+	 commonsense_reasoning  score: 128.57142857142856
+	 numerical_calculation  score: 45.0
+	 text_translation  score: 115.0
+	 code_reasoning  score: 57.5
+
+
